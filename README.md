@@ -4,9 +4,8 @@
 
 # 𝓑𝓐𝓢𝓘𝓒 𝓓𝓝𝓘
 |
-╰┈➤ : < Specific Dni > Do not Cover . |
+╰┈➤ : < Specific Dni > Do not Cover , Kodocons , lolicons , shotacons , proships , darkships , homophobics , racists , toxic , transphobes |
 
 <img width="735" height="407" alt="image" src="https://github.com/user-attachments/assets/d942ff1a-8b4e-4b50-a819-4ec7c87423e4" />
 
 
-wip..
