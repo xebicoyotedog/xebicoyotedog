@@ -1,3 +1,12 @@
+# 𝓦𝓮𝓵𝓬𝓸𝓶𝓮 ! (❁´◡`❁)
+
 <img width="178" height="178" alt="image" src="https://github.com/user-attachments/assets/79ad169d-3776-4150-9d2c-6b7d69729e0f" />
 
-wip!!
+# 𝓑𝓐𝓢𝓘𝓒 𝓓𝓝𝓘
+|
+╰┈➤ : < Specific Dni > Do not Cover . |
+
+<img width="735" height="407" alt="image" src="https://github.com/user-attachments/assets/d942ff1a-8b4e-4b50-a819-4ec7c87423e4" />
+
+
+wip..
